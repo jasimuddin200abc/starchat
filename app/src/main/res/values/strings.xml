@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Star Party</string>
+    <string name="home_badge_ready">Build Ready</string>
+    <string name="home_title">Star Party</string>
+    <string name="home_subtitle">Clean Android Jetpack Compose project configured and ready for GitHub and APK builds.</string>
+    <string name="home_status_title">Project Status</string>
+    <string name="home_status_gradle">Gradle Kotlin DSL (.kts) verified</string>
+    <string name="home_status_compose">Material 3 &amp; Edge-to-Edge enabled</string>
+    <string name="home_status_icons">Custom adaptive launcher icons set</string>
+    <string name="home_status_tests">Unit &amp; Robolectric tests ready</string>
+    <string name="home_action_verify">Check Ready State</string>
+    <string name="home_action_verified">Ready to Push to GitHub</string>
+    <string name="icon_app_logo_desc">Star Party emblem</string>
+</resources>

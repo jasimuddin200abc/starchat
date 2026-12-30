@@ -1,0 +1,6 @@
+{
+  "name": "Star Party",
+  "description": "Clean, build-ready Android Jetpack Compose project for Star Party.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
